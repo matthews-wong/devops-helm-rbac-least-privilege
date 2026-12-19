@@ -1,0 +1,2 @@
+# Dev reads the same objects as prod; only the footprint differs.
+replicaCount: 1
